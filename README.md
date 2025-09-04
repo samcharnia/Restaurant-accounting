@@ -1,0 +1,1 @@
+Set APP_PASSWORD env var in hosting and deploy. Local: pip install -r requirements.txt && APP_PASSWORD=changeme streamlit run app.py
